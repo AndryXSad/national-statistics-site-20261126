@@ -10,6 +10,8 @@
 // Serve app/ locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// Note: this entrypoint only copies files and writes the dossier — it never
+// rewrites app/ or screenshots/, so its output is byte-identical on re-runs.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
